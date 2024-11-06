@@ -56,5 +56,13 @@ Un e-commerce es una tienda online que permite a los usuarios comprar productos 
 
 * Utiliza la API de Mercado Pago para integrar las funciones de pago en tu e-commerce.
 
+Además para crear un e-commerce completo, necesitarás implementar más funcionalidades como:
+
+* Registro y autenticación de usuarios.
+
+* Gestión de pedidos y envíos.
+
+* Integración con sistemas de pago y logística
+
 
 
