@@ -66,3 +66,54 @@ Además para crear un e-commerce completo, necesitarás implementar más funcion
 
 
 
+## PERN 
+Realizamos una aplicación de tareas, donde se van a poder crear, editar y eliminar. Contiene un frontend, backend, base de datos, dentro de esto hay un Log In con datos autentificados y contraseñas encriptadas. 
+
+PERN es una combinación de tecnologías que te permite crear aplicaciones web completas, robustas y escalables, usando las siguientes tecnologias:
+
+**P:** **PostgreSQL:** Un sistema de gestión de bases de datos relacional (RDBMS) conocido por su seguridad, confiabilidad y capacidad de manejar grandes volúmenes de datos.
+
+**E:** **Express:** Un framework web para Node.js que te ayuda a crear APIs RESTful de forma rápida y eficiente.
+
+**R:** **React:** Una biblioteca JavaScript para construir interfaces de usuario (UIs) interactivas y dinámicas.
+
+**N:** **Node.js:** Un entorno de ejecución JavaScript que te permite crear aplicaciones web del lado del servidor.
+
+Además se utilizo tambien: 
+
+**React Router:** Una biblioteca que te permite gestionar la navegación entre diferentes páginas de tu aplicación React.
+
+**React Hook Form:** Un conjunto de hooks para manejar formularios en React de forma eficiente y sencilla.
+
+**Axios:** Una biblioteca para hacer peticiones HTTP desde tu aplicación React.
+
+**Context:** Un mecanismo para compartir datos entre componentes de React sin necesidad de pasarlos explícitamente por las props.
+
+**JSON Web Token (JWT):** Una forma estándar de autenticar y autorizar usuarios en aplicaciones web.
+
+**Tailwind CSS:** Un framework CSS para crear diseños personalizados de forma rápida y eficiente.
+
+Un proyecto PERN + extras te permite:
+
+* **Crear una base de datos robusta:** Con PostgreSQL, puedes crear una base de datos relacional que almacene la información de tu aplicación.
+
+* **Desarrollar APIs eficientes:** Express te permite crear APIs RESTful con facilidad para interactuar con la base de datos.
+
+* **Construir una interfaz de usuario dinámica:** React te permite crear una interfaz de usuario atractiva y fácil de usar.
+
+* **Gestionar la navegación:** React Router te permite crear una experiencia de usuario fluida y organizada.
+
+* **Simplificar el manejo de formularios:** React Hook Form facilita la creación de formularios y la validación de datos.
+
+* **Comunicarse con el servidor:** Axios te permite enviar y recibir datos desde el servidor.
+
+* **Compartir datos entre componentes:** Context te permite compartir datos de forma eficiente entre diferentes partes de tu aplicación.
+
+* **Autenticar y autorizar usuarios:** JWT te permite implementar un sistema de seguridad para tu aplicación.
+
+* **Diseñar estilos personalizados:** Tailwind CSS te permite crear diseños personalizados de forma rápida y con un código CSS conciso.
+
+
+
+
+
