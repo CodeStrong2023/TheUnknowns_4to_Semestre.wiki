@@ -36,7 +36,7 @@ El infinito positivo representa un valor que es mayor que cualquier número real
 
 * También se obtiene mediante expresiones como `1e1000`, que excede el rango de los `float` y se convierte automáticamente en infinito.
 
-```
+```python
 # Usando float para infinito positivo
 infinito_positivo = float('inf')
 print(infinito_positivo)  # Salida: inf
@@ -56,7 +56,7 @@ El infinito negativo representa un valor menor que cualquier número real en Pyt
 
 * También puedes crear un valor de infinito negativo multiplicando infinito positivo por `-1`.
 
-```
+```python
 # Usando float para infinito negativo
 infinito_negativo = float('-inf')
 print(infinito_negativo)  # Salida: -inf
@@ -140,6 +140,80 @@ pip install nombre_del_paquete
 ```
 
 Con estos comandos, se puede iniciar y gestionar Python de forma profesional en la terminal Linux, ajustando cada entorno y proyecto según nuestras necesidades.
+
+## Profundizando en String:
+
+### Documentación:
+
+**Doc string:** Una cadena de documentación (docstring) es una cadena de texto especial dentro de tu código. Se utiliza para describir qué hace una función, clase, módulo o método. Es una práctica recomendada usar docstrings para documentar tu código.
+
+**Dunder doc (doc):** Este atributo especial contiene el docstring asociado a un objeto. Puedes acceder al docstring de un objeto usando `objeto.__doc__`.
+
+### Método join para colecciones a cadenas:
+
+**Método `join`:** Este método te permite unir los elementos de una colección (como una lista o tupla) en una sola cadena, utilizando un separador que especificas.
+
+```python
+lista = ["Hola", "mundo", "!"]
+cadena_unida = " ".join(lista)
+print(cadena_unida) # Salida: Hola mundo !
+```
+
+### Método split cadena a lista:
+
+### Método `split`: Este método te permite dividir una cadena en una lista de subcadenas, utilizando un separador que especificas. Si no se proporciona ningún separador, se utiliza el espacio en blanco como separador por defecto.
+
+```python
+cadena = "Hola mundo!"
+lista_palabras = cadena.split()
+print(lista_palabras) # Salida: ['Hola', 'mundo!']
+```
+
+## Profundizando en Strings: Formato y Salida
+
+### Parámetro posicional de tipo String:
+
+En Python, puedes pasar cadenas como parámetros posicionales a funciones. Esto significa que el orden en que se pasan los parámetros determina cómo se asignan a las variables dentro de la función.
+
+```python
+def saludar(nombre, mensaje):
+  print(f"Hola {nombre}, {mensaje}!")
+
+saludar("Ana", "Buen día") # Salida: Hola Ana, Buen día!
+```
+
+
+### Uso del método format():
+
+**`format()`:** Este método te permite formatear cadenas utilizando "placeholders" (marcadores de posición). Los placeholders se representan con llaves `{}`.
+
+```python
+nombre = "Pedro"
+edad = 30
+mensaje = "Mi nombre es {} y tengo {} años.".format(nombre, edad)
+print(mensaje) # Salida: Mi nombre es Pedro y tengo 30 años.
+```
+
+### Uso del template literal:
+
+**Template literal:** Se utiliza la letra `"f"` antes de la cadena para indicar que es un template literal. Puedes insertar variables directamente dentro de la cadena con llaves {}.
+
+```python
+nombre = "Sofia"
+ciudad = "Madrid"
+mensaje = f"Hola {nombre}, ¿cómo estás en {ciudad}?"
+print(mensaje) # Salida: Hola Sofia, ¿cómo estás en Madrid?
+```
+
+### Uso del método print() para dar formato en la salida:
+
+`print()`: Este método te permite imprimir cadenas en la consola. Puedes usar el argumento sep para especificar un separador entre los elementos impresos y el argumento end para especificar un carácter final.
+
+```python
+nombre = "Juan"
+edad = 25
+print("Nombre:", nombre, "Edad:", edad, sep=" - ", end=".\n") # Salida: Nombre: Juan - Edad: 25.
+```
 
 
 
