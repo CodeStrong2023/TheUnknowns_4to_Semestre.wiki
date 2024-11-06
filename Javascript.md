@@ -67,6 +67,9 @@ Además para crear un e-commerce completo, necesitarás implementar más funcion
 
 
 ## PERN 
+
+Link para nuestro proyecto --> https://melodious-empathy-production.up.railway.app/ 
+
 Realizamos una aplicación de tareas, donde se van a poder crear, editar y eliminar. Contiene un frontend, backend, base de datos, dentro de esto hay un Log In con datos autentificados y contraseñas encriptadas. 
 
 PERN es una combinación de tecnologías que te permite crear aplicaciones web completas, robustas y escalables, usando las siguientes tecnologias:
@@ -113,6 +116,19 @@ Un proyecto PERN + extras te permite:
 
 * **Diseñar estilos personalizados:** Tailwind CSS te permite crear diseños personalizados de forma rápida y con un código CSS conciso.
 
+![image](https://github.com/user-attachments/assets/51747c5d-f3c1-4d55-b6c7-93d9cae9d785)
+
+![image](https://github.com/user-attachments/assets/3549f7b4-6fa8-4a90-a76a-6dfb4a36affb)
+
+![image](https://github.com/user-attachments/assets/1d1cfc74-8551-427b-8327-3a0421d1d9f7)
+
+
+![image](https://github.com/user-attachments/assets/3badba82-dc8e-4ea1-9d4a-7305a93f01f6)
+
+![image](https://github.com/user-attachments/assets/d0ebd623-7d02-4b53-95b6-1346163c62c5)
+
+
+![image](https://github.com/user-attachments/assets/8f2a67f1-2104-4b9d-98cf-058913f6af8b)
 
 
 
