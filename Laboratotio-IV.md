@@ -215,5 +215,79 @@ edad = 25
 print("Nombre:", nombre, "Edad:", edad, sep=" - ", end=".\n") # Salida: Nombre: Juan - Edad: 25.
 ```
 
+## Pygame: Creando juegos en Python
+
+Pygame es una biblioteca de Python diseñada para crear juegos y aplicaciones multimedia. Es de código abierto, fácil de usar y ofrece una amplia gama de funciones para:
+
+**Gráficos:** Dibujar formas básicas, cargar imágenes, gestionar sprites, crear animaciones.
+
+**Sonido:** Reproducir y mezclar sonidos, música y efectos de sonido.
+
+**Entrada:** Manejar eventos del teclado, el mouse y el joystick.
+
+**Colisiones:** Detectar colisiones entre objetos.
+
+**Reloj:** Controlar la velocidad del juego y mantener una tasa de cuadros estable.
+
+### Instalación:
+
+Puedes instalar Pygame usando pip:
+
+```bash
+pip install pygame
+```
+
+Ejemplo básico: 
+
+```python
+import pygame
+
+# Inicializar Pygame
+pygame.init()
+
+# Crear una ventana
+pantalla = pygame.display.set_mode((800, 600))
+pygame.display.set_caption("Mi primer juego")
+
+# Bucle principal del juego
+ejecutando = True
+while ejecutando:
+  # Gestionar eventos
+  for evento in pygame.event.get():
+    if evento.type == pygame.QUIT:
+      ejecutando = False
+
+  # Rellenar la pantalla con un color
+  pantalla.fill((255, 255, 255)) # Blanco
+
+  # Actualizar la pantalla
+  pygame.display.flip()
+
+# Salir de Pygame
+pygame.quit()
+```
+
+**Explicación:**
+
+`import pygame`: Importa la biblioteca Pygame.
+
+`pygame.init()`: Inicializa todos los módulos de Pygame.
+
+`pantalla = pygame.display.set_mode((800, 600))`: Crea una ventana de 800x600 píxeles.
+
+`pygame.display.set_caption("Mi primer juego")`: Establece el título de la ventana.
+
+`while ejecutando:`: El bucle principal del juego, donde se ejecuta el código del juego.
+
+`for evento in pygame.event.get():`: Gestiona los eventos que ocurren en la ventana.
+
+`if evento.type == pygame.QUIT:`: Si el usuario cierra la ventana, ejecutando se vuelve False.
+
+`pantalla.fill((255, 255, 255))`: Rellena la pantalla con blanco (RGB: 255, 255, 255).
+
+`pygame.display.flip()`: Actualiza la pantalla para mostrar los cambios.
+
+`pygame.quit()`: Cierra Pygame al final del juego.
+
 
 
