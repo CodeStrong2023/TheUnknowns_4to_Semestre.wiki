@@ -280,3 +280,29 @@ Los módulos globales en Node.js están disponibles en cualquier parte del siste
 Se utilizan generalmente para herramientas de línea de comandos o módulos que se necesitan en varios proyectos.
 
 No se recomienda usar módulos globales a menudo debido a posibles conflictos de versiones y problemas de seguridad.
+
+**Módulos y el Sistema de Archivos en Node.js**
+
+En Node.js, el módulo fs (File System) te permite interactuar con el sistema de archivos de tu sistema operativo. Este módulo proporciona una amplia gama de funciones para:
+
+* **Leer archivos:** Puedes leer archivos de texto, archivos binarios y archivos de cualquier tipo.
+
+* **Escribir archivos:** Puedes escribir datos en archivos existentes o crear nuevos archivos.
+
+* **Crear y eliminar directorios:** Puedes crear nuevos directorios y eliminar directorios existentes.
+
+* **Obtener información sobre archivos y directorios:** Puedes obtener información como el tamaño, la fecha de modificación, los permisos y otros detalles.
+
+* **Mover y copiar archivos:** Puedes mover archivos de un lugar a otro o copiar archivos.
+
+**Características del módulo fs:**
+
+**Asincronía: **La mayoría de las funciones del módulo fs son asíncronas, lo que significa que no bloquean la ejecución del código mientras se realizan las operaciones del sistema de archivos.
+
+**Callbacks:** Las funciones asíncronas del módulo fs utilizan callbacks para manejar el resultado de las operaciones.
+
+**Promesas:** Desde Node.js v10, el módulo fs también proporciona funciones que devuelven promesas, lo que facilita la gestión de la asincronía.
+
+**Funciones síncronas:** El módulo fs también incluye funciones síncronas, pero se recomienda evitarlas, ya que pueden bloquear la ejecución del código.
+
+![image](https://github.com/user-attachments/assets/d086b6c1-8476-480d-9504-c82035107e2f)
