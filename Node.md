@@ -228,5 +228,55 @@ Si la promesa se rechaza, se captura el error en el bloque catch.
 `Integración con promesas`: Async/Await funciona en conjunto con las promesas, lo que te permite utilizar las funciones .then() y .catch() si es necesario.
 
 
+## Módulos en Node.js: El ámbito global 
+
+En Node.js, los módulos son archivos JavaScript que encapsulan código reutilizable. Estos módulos pueden ser archivos locales dentro de tu proyecto o módulos externos instalados desde npm.
+
+**El ámbito global en Node.js**
+
+En Node.js, el ámbito global es diferente al de los navegadores web. En un navegador, el ámbito global es window, pero en Node.js, el ámbito global es un objeto llamado global.
+
+**¿Qué significa que un módulo sea "global"?**
+
+Un módulo se considera "global" cuando está disponible para ser utilizado en cualquier parte de tu aplicación, sin importar dónde esté definido. Esto se logra a través de la instalación global del módulo usando npm.
+
+```javascript
+npm install -g <nombre_del_modulo>
+```
+
+Al instalar un módulo globalmente, este se coloca en una carpeta específica de tu sistema operativo, y se vuelve accesible desde cualquier terminal o proyecto.
+
+**Diferencias entre módulos globales y locales:**
+
+**Módulos globales:**
+
+     * Se instalan con npm install -g.
+
+     * Están disponibles en cualquier parte del sistema.
+
+     * Se utilizan generalmente para herramientas de línea de comandos o módulos que se necesitan en varios proyectos.
+
+**Módulos locales:**
+
+* Se instalan con npm install dentro de un proyecto.
+
+* Están disponibles solo dentro del proyecto en el que se instalaron.
+
+* Se utilizan generalmente para funcionalidades específicas del proyecto.
+
+**¿Por qué no se recomienda usar módulos globales a menudo?**
+
+* **Conflictos de versiones:** Si dos proyectos utilizan la misma biblioteca pero con diferentes versiones, pueden surgir conflictos.
+
+* **Dependencias ocultas:** Los módulos globales pueden crear dependencias ocultas que pueden ser difíciles de rastrear.
+
+* **Seguridad:** Los módulos globales pueden ser más vulnerables a ataques de seguridad.
 
 
+En resumen:
+
+Los módulos globales en Node.js están disponibles en cualquier parte del sistema.
+
+Se utilizan generalmente para herramientas de línea de comandos o módulos que se necesitan en varios proyectos.
+
+No se recomienda usar módulos globales a menudo debido a posibles conflictos de versiones y problemas de seguridad.
