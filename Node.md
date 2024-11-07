@@ -182,6 +182,50 @@ const miPromesa = new Promise((resolve, reject) => {
 
 **Encadenamiento de operaciones:** Puedes encadenar múltiples operaciones asíncronas utilizando .then() y .catch().
 
+## Async/Await: Una sintaxis más dulce para la asincronía
+
+Async/Await es una sintaxis más limpia y legible para trabajar con promesas en JavaScript. Te permite escribir código asíncrono que se parece mucho al código síncrono tradicional, haciendo que sea más fácil de leer, entender y mantener.
+
+**¿Cómo funciona Async/Await?**
+
+`async`: Se utiliza para declarar una función asíncrona. Las funciones asíncronas siempre retornan una promesa.
+
+`await`: Se utiliza dentro de una función asíncrona para esperar que una promesa se resuelva. La ejecución del código se pausará hasta que la promesa se resuelva y luego continuará con el valor de la promesa.
+
+```javascript
+const fs = require('fs').promises;
+
+async function leerArchivo(nombreArchivo) {
+  try {
+    const contenido = await fs.readFile(nombreArchivo, 'utf8');
+    console.log('Contenido del archivo:', contenido);
+  } catch (error) {
+    console.error('Error al leer el archivo:', error);
+  }
+}
+
+leerArchivo('archivo.txt');
+```
+
+Explicación:
+
+`leerArchivo()` es una función asíncrona declarada con async.
+
+`await fs.readFile(nombreArchivo, 'utf8')` espera que la promesa de fs.readFile() se resuelva.
+
+Si la promesa se resuelve, el valor de la promesa (el contenido del archivo) se asigna a la variable contenido.
+
+Si la promesa se rechaza, se captura el error en el bloque catch.
+
+**Beneficios de Async/Await:**
+
+`Lecturabilidad`: El código se vuelve más legible y similar al código síncrono.
+
+`Control de flujo`: El flujo de control del código es más fácil de seguir.
+
+`Manejo de errores`: Los errores se manejan de forma más natural utilizando try...catch.
+
+`Integración con promesas`: Async/Await funciona en conjunto con las promesas, lo que te permite utilizar las funciones .then() y .catch() si es necesario.
 
 
 
